@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Meu Diário de Rolês</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📒 Meu Diário de Rolês</h1>
+
+    <textarea id="inputRole" placeholder="O que você fez hoje?"></textarea>
+    <button onclick="salvarRole()">Salvar rolê</button>
+
+    <h2>🗓️ Rolês salvos:</h2>
+    <ul id="listaRoles"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
